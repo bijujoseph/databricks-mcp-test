@@ -1,0 +1,8 @@
+a2a-sdk[http-server]>=0.3.0
+langgraph
+langchain-core
+databricks-langchain
+httpx
+uvicorn
+pydantic
+starlette
